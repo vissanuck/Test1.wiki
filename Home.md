@@ -1,2 +1,2 @@
- Hello Java  
- Hello STIW3054
+1. Hello Java  
+2. Hello STIW3054
